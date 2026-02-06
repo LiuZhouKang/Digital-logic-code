@@ -1,0 +1,17 @@
+aludec:
+
+add 0000
+sub 0001
+and 0010
+or 0011
+slt 0100
+xor 0101
+sll 0110
+srl 0111
+sra 1000
+jr 1001
+
+bne 1010
+ori 0011
+andi 0010
+lui 1011

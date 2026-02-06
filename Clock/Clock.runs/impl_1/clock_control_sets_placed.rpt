@@ -1,0 +1,98 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2024.1 (win64) Build 5076996 Wed May 22 18:37:14 MDT 2024
+| Date         : Sat Nov 23 09:51:04 2024
+| Host         : LiuZhouKang running 64-bit major release  (build 9200)
+| Command      : report_control_sets -verbose -file clock_control_sets_placed.rpt
+| Design       : clock
+| Device       : xc7a35t
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Control Set Information
+
+Table of Contents
+-----------------
+1. Summary
+2. Histogram
+3. Flip-Flop Distribution
+4. Detailed Control Set Information
+
+1. Summary
+----------
+
++----------------------------------------------------------+-------+
+|                          Status                          | Count |
++----------------------------------------------------------+-------+
+| Total control sets                                       |    20 |
+|    Minimum number of control sets                        |    20 |
+|    Addition due to synthesis replication                 |     0 |
+|    Addition due to physical synthesis replication        |     0 |
+| Unused register locations in slices containing registers |    82 |
++----------------------------------------------------------+-------+
+* Control sets can be merged at opt_design using control_set_merge or merge_equivalent_drivers
+** Run report_qor_suggestions for automated merging and remapping suggestions
+
+
+2. Histogram
+------------
+
++--------------------+-------+
+|       Fanout       | Count |
++--------------------+-------+
+| Total control sets |    20 |
+| >= 0 to < 4        |     3 |
+| >= 4 to < 6        |    12 |
+| >= 6 to < 8        |     0 |
+| >= 8 to < 10       |     0 |
+| >= 10 to < 12      |     1 |
+| >= 12 to < 14      |     0 |
+| >= 14 to < 16      |     0 |
+| >= 16              |     4 |
++--------------------+-------+
+* Control sets can be remapped at either synth_design or opt_design
+
+
+3. Flip-Flop Distribution
+-------------------------
+
++--------------+-----------------------+------------------------+-----------------+--------------+
+| Clock Enable | Synchronous Set/Reset | Asynchronous Set/Reset | Total Registers | Total Slices |
++--------------+-----------------------+------------------------+-----------------+--------------+
+| No           | No                    | No                     |               3 |            2 |
+| No           | No                    | Yes                    |               0 |            0 |
+| No           | Yes                   | No                     |              31 |           11 |
+| Yes          | No                    | No                     |              26 |           19 |
+| Yes          | No                    | Yes                    |               0 |            0 |
+| Yes          | Yes                   | No                     |             130 |           41 |
++--------------+-----------------------+------------------------+-----------------+--------------+
+
+
+4. Detailed Control Set Information
+-----------------------------------
+
++----------------+----------------------+----------------------+------------------+----------------+--------------+
+|  Clock Signal  |     Enable Signal    |   Set/Reset Signal   | Slice Load Count | Bel Load Count | Bels / Slice |
++----------------+----------------------+----------------------+------------------+----------------+--------------+
+|  clk_IBUF_BUFG | count2[45]_i_2_n_0   |                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG | count3[45]_i_2_n_0   |                      |                1 |              1 |         1.00 |
+|  clk_IBUF_BUFG |                      |                      |                2 |              3 |         1.50 |
+|  clk_IBUF_BUFG | h2[3]_i_1_n_0        |                      |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | h1[3]_i_1_n_0        |                      |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | m2[3]_i_1_n_0        |                      |                4 |              4 |         1.00 |
+|  clk_IBUF_BUFG | m1[3]_i_1_n_0        |                      |                3 |              4 |         1.33 |
+|  clk_IBUF_BUFG | s1[3]_i_1_n_0        |                      |                4 |              4 |         1.00 |
+|  clk_IBUF_BUFG | s2[3]_i_1_n_0        |                      |                3 |              4 |         1.33 |
+|  clk_IBUF_BUFG | target_h2[3]_i_2_n_0 | target_h2            |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | target_h1[3]_i_1_n_0 | target_h2            |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | target_s1[3]_i_1_n_0 | target_s2[3]_i_1_n_0 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | target_s2[3]_i_2_n_0 | target_s2[3]_i_1_n_0 |                1 |              4 |         4.00 |
+|  clk_IBUF_BUFG | target_m2[3]_i_2_n_0 | target_m2[3]_i_1_n_0 |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG | target_m1[3]_i_1_n_0 | target_m2[3]_i_1_n_0 |                2 |              4 |         2.00 |
+|  clk_IBUF_BUFG |                      | sel_reg_n_0_[2]      |                5 |             11 |         2.20 |
+|  clk_IBUF_BUFG | led1_i_1_n_0         | reset_IBUF           |                8 |             16 |         2.00 |
+|  clk_IBUF_BUFG |                      | sel                  |                6 |             20 |         3.33 |
+|  clk_IBUF_BUFG | count2[45]_i_2_n_0   | count2[45]_i_1_n_0   |               12 |             45 |         3.75 |
+|  clk_IBUF_BUFG | count3[45]_i_2_n_0   | count3[45]_i_1_n_0   |               12 |             45 |         3.75 |
++----------------+----------------------+----------------------+------------------+----------------+--------------+
+
+

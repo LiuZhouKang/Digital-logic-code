@@ -1,0 +1,6 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+D:/Xilinx/Workspace/single-cycle-mips/single-cycle-mips.sim/sim_1/synth/func/xsim/testbench_func_synth.v,1733883496,verilog,,,,adder;adder_0;alu;datapath;dmem;flopr;glbl;mips;regfile;top,,uvm,,,,,,
+D:/Xilinx/Workspace/single-cycle-mips/single-cycle-mips.srcs/sim_1/new/testbench.sv,1733816795,systemVerilog,,,,testbench,,uvm,,,,,,

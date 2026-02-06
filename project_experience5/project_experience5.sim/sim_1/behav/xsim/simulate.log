@@ -1,0 +1,5 @@
+Time resolution is 1 ps
+Error: A = xx 
+outputs = 00,m_e = xx
+test_total =         93 ,erroes_total =          0 
+$finish called at time : 965 ns : File "D:/Xilinx/Workspace/project_experience5/project_experience5.srcs/sim_1/new/sale_56_tb.sv" Line 40

@@ -1,0 +1,7 @@
+0.7
+2020.2
+May 22 2024
+19:03:11
+D:/Xilinx/Workspace/hello_led/hello_led.sim/sim_1/behav/xsim/glbl.v,1708598507,verilog,,,,glbl,,uvm,,,,,,
+D:/Xilinx/Workspace/hello_led/hello_led.srcs/sim_1/new/hello_led_tb.sv,1730516133,systemVerilog,,,,hello_led_tb,,uvm,,,,,,
+D:/Xilinx/Workspace/hello_led/hello_led.srcs/sources_1/new/hello_led.sv,1730516133,systemVerilog,,D:/Xilinx/Workspace/hello_led/hello_led.srcs/sim_1/new/hello_led_tb.sv,,hello_led,,uvm,,,,,,

@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.1 (64-bit)
+# SW Build 5076996 on Wed May 22 18:37:14 MDT 2024
+# IP Build 5075265 on Wed May 22 21:45:21 MDT 2024
+# SharedData Build 5076995 on Wed May 22 18:29:18 MDT 2024
+# Start of session at: Sun Nov 10 21:24:31 2024
+# Process ID: 20116
+# Current directory: D:/Xilinx/Workspace/task2/task2.runs/synth_1
+# Command line: vivado.exe -log SV.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source SV.tcl
+# Log file: D:/Xilinx/Workspace/task2/task2.runs/synth_1/SV.vds
+# Journal file: D:/Xilinx/Workspace/task2/task2.runs/synth_1\vivado.jou
+# Running On        :LiuZhouKang
+# Platform          :Windows Server 2016 or Windows 10
+# Operating System  :22631
+# Processor Detail  :13th Gen Intel(R) Core(TM) i9-13900HX
+# CPU Frequency     :2419 MHz
+# CPU Physical cores:24
+# CPU Logical cores :32
+# Host memory       :16907 MB
+# Swap memory       :6710 MB
+# Total Virtual     :23617 MB
+# Available Virtual :11659 MB
+#-----------------------------------------------------------
+source SV.tcl -notrace
